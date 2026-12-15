@@ -18,7 +18,7 @@ I've been building full-stack web projects for 2 years and recently picked up ga
      engineering quality, recent activity, and portfolio value.
      To adjust names/descriptions/tech tags/scores, edit .github/projects_config.json -->
 <!-- PROJECTS:START -->
-*Auto-updated: 7 December 2026*
+*Auto-updated: 15 December 2026*
 
 ### 🕹️ [BitArcade v2 — Game Discovery Platform](https://github.com/AparneetDey/BitArcade-v2) `✅ COMPLETED`
 Rebuilt from scratch: a full-stack gaming discovery platform with 500K+ games via the RAWG API, secure auth, advanced filtering, and similar game recommendations.
